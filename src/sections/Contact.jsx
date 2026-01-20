@@ -99,17 +99,17 @@ export const Contact = () => {
             {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16">
           <span className="text-secondary-foreground text-sm font-medium tracking-wider uppercase animate-fade-in">
-            Get In Touch
+            Kontakt Aufnehmen
           </span>
           <h2 className="text-4xl md:text-5xl font-bold mt-4 mb-6 animate-fade-in animation-delay-100 text-secondary-foreground">
-            Let's build{" "}
+            Lass uns{" "}
             <span className="font-serif italic font-normal text-white">
-              something great.
+              etwas Großartiges erschaffen.
             </span>
           </h2>
           <p className="text-muted-foreground animate-fade-in animation-delay-200">
-            Have a project in mind? I'd love to hear about it. Send me a message
-            and let's discuss how we can work together.
+            Haben Sie einen Ausbildungsplatz mit spannenden Projekten? Ich würde mich sehr freuen, mehr darüber 
+            zu erfahren. Schreiben Sie mir gerne eine Nachricht, dann können wir das gemeinsam besprechen.
           </p>
         </div>
 
@@ -127,7 +127,7 @@ export const Contact = () => {
                         id="name" 
                         type="text" 
                         required
-                        placeholder="Your name..."
+                        placeholder="Dein Name..."
                         value={formData.name}
                         onChange={(e) => 
                             setFormData({ ...formData, name: e.currentTarget.value })
@@ -147,7 +147,7 @@ export const Contact = () => {
                         id="email"
                         type="email"
                         required
-                        placeholder="your@email.com"
+                        placeholder="deine@email.com"
                         value={formData.email}
                         onChange={(e) =>
                             setFormData({ ...formData, email: e.target.value })
@@ -161,7 +161,7 @@ export const Contact = () => {
                         htmlFor="messege" 
                         className="block text-sm font-medium mb-2"
                         >
-                        Message
+                        Nachricht
                         </label>
                         <textarea 
                         rows={5}
@@ -170,7 +170,7 @@ export const Contact = () => {
                         onChange={(e) => 
                             setFormData({ ...formData, message: e.currentTarget.value })
                         }
-                        placeholder="Your name..."
+                        placeholder="Deine Nachricht..."
                         className="w-full px-4 py-3 bg-surface rounded-xl border border-border focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all resize-none"
                         />
                     </div>
@@ -183,12 +183,12 @@ export const Contact = () => {
                     >
                         {isLoading ? (
                          <>
-                        Send Message
+                        Nachricht senden
                         <Send />
                         </>
                         ) : (
                         <>
-                        Send Message
+                        Nachricht senden
                         <Send  className="w-5 h-5"/>
                         </>
                         )}
@@ -218,7 +218,7 @@ export const Contact = () => {
           <div className="space-y-6 animate-fade-in animation-delay-400">
             <div className="glass rounded-3xl p-8">
               <h3 className="text-xl font-semibold mb-6">
-                Contact Information
+                Kontaktinformationen
               </h3>
               <div className="space-y-4">
                 {contactInfo.map((item, i) => (
@@ -245,12 +245,12 @@ export const Contact = () => {
             <div className="glass rounded-3xl p-8 border border-primary/30">
               <div className="flex items-center gap-3 mb-4">
                 <span className="w-3 h-3 bg-green-500 rounded-full animate-pulse" />
-                <span className="font-medium">Currently Available</span>
+                <span className="font-medium">Derzeit verfügbar</span>
               </div>
               <p className="text-muted-foreground text-sm">
-                I'm currently open to new opportunities and exciting projects.
-                Whether you need a full-time engineer or a freelance consultant,
-                let's talk!
+                Ich bin derzeit offen für einen Ausbildungsplatz mit spannenden Projekten.
+                Gerne würde ich mehr darüber erfahren – schreiben Sie mir einfach eine Nachricht, dann besprechen wir 
+                alles Weitere.
               </p>
             </div>
           </div>

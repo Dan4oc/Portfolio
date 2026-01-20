@@ -3,35 +3,35 @@ import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
 const projects = [
     {
         title: "Netflix clon",
-        description:    "A comprehensive financial analytics platform with real-time data visualization, portfolio management, and AI-powered insights.",
+        description:    "Eine Webanwendung im Netflix-Stil, entwickelt mit React, mit API-basierten Filmdaten, dynamischem Routing und responsivem Design.",
     image: "/projects/project1.png",
-    tags: ["React", "Typescript", "NodeJS"],
+    tags: ["React", "JavaScript", "API", "React Router"],
     link: "https://nneettfflliix.netlify.app/",
     github: "https://github.com/Dan4oc/netflix.git",
     },
 
     {
-    title: "E-Commerce Platform",
+    title: "E-Commerce-Platform",
     description:
-      "A full-featured e-commerce solution with inventory management, payment processing, and analytics dashboard.",
+      "Eine vollumfängliche E-Commerce-Lösung mit Bestandsverwaltung, Zahlungsabwicklung und Analyse-Dashboard.",
     image: "/projects/project2.png",
     tags: ["Next.js", "Stripe", "PostgreSQL", "Tailwind"],
     link: "#",
     github: "#",
   },
   {
-    title: "AI Writing Assistant",
+    title: "KI-Schreibassistent",
     description:
-      "An intelligent writing tool powered by GPT-4, helping users create better content faster.",
+      "Eine umfassende Finanzanalyse-Plattform mit Echtzeit-Datenvisualisierung, Portfoliomanagement und KI-gestützten Analysen.",
     image: "/projects/project3.png",
-    tags: ["React", "OpenAI", "Python", "FastAPI"],
+    tags: ["React", "Typescript", "NodeJs"],
     link: "#",
     github: "#",
   },
   {
-    title: "Project Management Tool",
+    title: "Projektmanagement-Tool",
     description:
-      "A collaborative workspace for teams with real-time updates, task tracking, and integrations.",
+      "Ein kollaborativer Arbeitsbereich für Teams mit Echtzeit-Updates, Aufgabenverfolgung und Integrationen.",
     image: "/projects/project4.png",
     tags: ["Next.js", "Socket.io", "MongoDB", "Redis"],
     link: "#",
