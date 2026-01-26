@@ -6,8 +6,8 @@ const projects = [
         description:    "Eine Webanwendung im Netflix-Stil, entwickelt mit React, mit API-basierten Filmdaten, dynamischem Routing und responsivem Design.",
     image: "/projects/project1.png",
     tags: ["React", "JavaScript", "API", "React Router"],
-    link: "https://nneettfflliix.netlify.app/",
-    github: "https://github.com/Dan4oc/netflix.git",
+    link: "https://dan4oc-projects-clon.netlify.app/",
+    github: "https://github.com/Dan4oc/netflix",
     },
 
     {
