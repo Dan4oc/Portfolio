@@ -92,7 +92,7 @@ export const Hero = () => {
                                 Kontakt aufnehmen <ArrowRight className="w-5 h-5"/>
                             </Button>
                             </a>
-                            <a href="/Lebenslauf_Danylo_Honchariuk.pdf" download>
+                            <a href="/CV_Lebenslauf_Honchariuk.pdf" download>
                            <AnimatedBorderButton>
                             <Download className="w-5 h-5" />
                                Download CV
